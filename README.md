@@ -4,7 +4,8 @@
 
 How AI Thinks takes someone with no maths beyond adding and multiplying from "what is guessing the next letter?" to "I just trained a neural network myself", in about ten minutes of scrolling and playing. Every chapter also has a "For engineers" panel with the real maths.
 
-**Try it live:** https://abhijeet12905-ctrl.github.io/how-ai-thinks/
+**Try it live:** https://how-ai-thinks-abhijeet.vercel.app
+(also on GitHub Pages: https://abhijeet12905-ctrl.github.io/how-ai-thinks/)
 
 ## What's inside
 
@@ -58,7 +59,7 @@ test/               engine tests (no browser needed)
 `index.html` is prebuilt and committed, so any static host can serve the repo as-is.
 
 - **GitHub Pages:** Settings → Pages → Deploy from a branch → `main` / root.
-- **Vercel:** import the repo. `vercel.json` tells Vercel to serve the committed page with no install or build step.
+- **Vercel:** import the repo. `vercel.json` tells Vercel to serve the committed page with no install or build step. Every push to `main` redeploys it.
 
 ## Credits
 
