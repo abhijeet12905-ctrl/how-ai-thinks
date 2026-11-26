@@ -4,7 +4,7 @@
 
 How AI Thinks takes someone with no maths beyond adding and multiplying from "what is guessing the next letter?" to "I just trained a neural network myself", in about ten minutes of scrolling and playing. Every chapter also has a "For engineers" panel with the real maths.
 
-**Live:** https://claude.ai/artifact/Ggq8TzYRLm9QCYPzcwJPe6
+**Try it live:** https://abhijeet12905-ctrl.github.io/how-ai-thinks/
 
 ## What's inside
 
