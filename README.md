@@ -44,6 +44,8 @@ npm test        # gradient checks + loss falls on every built-in text
 
 ```
 index.html          the built page (this is what gets deployed)
+favicon.*, icon-*.png, apple-touch-icon.png, site.webmanifest   app icons
+og-image.png        the link-preview card for WhatsApp, LinkedIn, X and Slack
 src/engine.js       the neural network: forward pass, backprop, Adam, gradient check
 src/data.js         training texts and the data behind each chapter
 src/ch0.jsx … ch7.jsx   one file per chapter
