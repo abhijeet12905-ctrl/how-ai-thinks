@@ -253,9 +253,8 @@ export function Chapter({ n, kicker, title, lead, children, panel, wrap, pinned 
             <span className="rounded bg-ink px-1.5 py-0.5 text-paper">{n === 0 ? 'Start' : 'Chapter ' + n}</span>
             <span>{kicker}</span>
           </div>
-          <h2 id={'h-ch-' + n} tabIndex={-1} className="scroll-mt-[64px] font-display text-[2.3rem] font-semibold leading-[1.05] tracking-tight text-ink sm:text-5xl">
-            {title}
-          </h2>
+          {/* The start chapter's title is the page's one H1; the other chapters are H2s. */}
+          {React.createElement(n === 0 ? 'h1' : 'h2', { id: 'h-ch-' + n, tabIndex: -1, className: 'scroll-mt-[64px] font-display text-[2.3rem] font-semibold leading-[1.05] tracking-tight text-ink sm:text-5xl' }, title)}
           {lead && <p className="mt-4 text-xl leading-relaxed text-ink">{lead}</p>}
           <div className="prose-steps mt-6 space-y-5 text-[1.08rem] leading-[1.7] text-ink lg:space-y-[16vh]">{children}</div>
         </div>

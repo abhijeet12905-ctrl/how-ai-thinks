@@ -87,7 +87,7 @@ export function WordMap() {
                 <line x1={A.x} y1={A.y} x2={B.x} y2={B.y} stroke="#1B1B1F" strokeWidth={1.5} markerEnd="url(#arrowY)" />
                 <line x1={K.x} y1={K.y} x2={R.x} y2={R.y} stroke="#FFD23F" strokeWidth={7} strokeLinecap="round" />
                 <line x1={K.x} y1={K.y} x2={R.x} y2={R.y} stroke="#1B1B1F" strokeWidth={1.5} strokeDasharray="5 4" markerEnd="url(#arrowY)" />
-                <circle cx={R.x} cy={R.y} r={13} fill="none" stroke={hit ? '#2DA44E' : '#E5484D'} strokeWidth={2.5} />
+                <circle cx={R.x} cy={R.y} r={13} fill="none" stroke={hit ? '#1A7F37' : '#C62F35'} strokeWidth={2.5} />
               </g>
             )}
             {pts.map((p, i) => {

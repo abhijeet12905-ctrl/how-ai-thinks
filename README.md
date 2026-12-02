@@ -7,6 +7,8 @@ How AI Thinks takes someone with no maths beyond adding and multiplying from "wh
 **Try it live:** https://how-ai-thinks-abhijeet.vercel.app
 (also on GitHub Pages: https://abhijeet12905-ctrl.github.io/how-ai-thinks/)
 
+![How AI Thinks: a tiny network trained in the browser for 24 seconds continues the sentence "the fox", with its top guesses for the next letter shown as bars](screenshot.png)
+
 ## What's inside
 
 | | Chapter | What you do |
@@ -46,6 +48,9 @@ npm test        # gradient checks + loss falls on every built-in text
 index.html          the built page (this is what gets deployed)
 favicon.*, icon-*.png, apple-touch-icon.png, site.webmanifest   app icons
 og-image.png        the link-preview card for WhatsApp, LinkedIn, X and Slack
+screenshot.png      the picture at the top of this README
+robots.txt, sitemap.xml   tell search engines and AI crawlers what to read
+vercel.json         Vercel settings: serve the prebuilt page, plus security headers
 src/engine.js       the neural network: forward pass, backprop, Adam, gradient check
 src/data.js         training texts and the data behind each chapter
 src/ch0.jsx … ch7.jsx   one file per chapter
@@ -65,7 +70,7 @@ test/               engine tests (no browser needed)
 
 ## Credits
 
-Designed & directed by **Abhijeet Prasad**. GitHub: https://github.com/abhijeet12905-ctrl
+Designed & directed by **[Abhijeet Prasad](https://github.com/abhijeet12905-ctrl)**.
 
 ## License
 

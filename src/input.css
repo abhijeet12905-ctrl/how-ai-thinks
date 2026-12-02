@@ -11,8 +11,8 @@
   --muted: #6B6A73;
   --blue: #2F5BFF;
   --hi: #FFD23F;
-  --bad: #E5484D;
-  --good: #2DA44E;
+  --bad: #C62F35;
+  --good: #1A7F37;
   --font-display: 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
   --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
@@ -79,10 +79,10 @@ input[type='range']:disabled { opacity: 0.4; cursor: not-allowed; }
 @media (min-width:900px){.ch-title{display:inline-block}}
 .seg-cur{animation:segPulse 1.6s ease-in-out infinite}
 @keyframes segPulse{50%{box-shadow:0 0 0 3px rgba(47,91,255,.25)}}
-html.rv .chapter .rv-k,html.rv .chapter h2,html.rv .chapter h2+p{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
-html.rv .chapter h2{transform:translateY(40px) skewY(2deg);transition-delay:.08s}
-html.rv .chapter h2+p{transition-delay:.18s}
-html.rv .chapter.seen .rv-k,html.rv .chapter.seen h2,html.rv .chapter.seen h2+p{opacity:1;transform:none}
+html.rv .chapter .rv-k,html.rv .chapter :is(h1,h2),html.rv .chapter :is(h1,h2)+p{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+html.rv .chapter :is(h1,h2){transform:translateY(40px) skewY(2deg);transition-delay:.08s}
+html.rv .chapter :is(h1,h2)+p{transition-delay:.18s}
+html.rv .chapter.seen .rv-k,html.rv .chapter.seen :is(h1,h2),html.rv .chapter.seen :is(h1,h2)+p{opacity:1;transform:none}
 .g-on [data-g]{position:relative;outline:2.5px dashed var(--ink);outline-offset:5px;border-radius:8px}
 .g-on [data-g]:before{content:attr(data-g);position:absolute;top:50%;margin-top:-12px;left:-17px;width:24px;height:24px;border-radius:50%;background:var(--hi);border:1.5px solid var(--ink);color:var(--ink);font:700 12px/21px var(--font-mono);text-align:center;z-index:3;box-shadow:2px 2px 0 var(--ink);animation:gPop .35s cubic-bezier(.2,.9,.3,1.4) both}
 .g-on [data-g="4"],.g-on [data-g="5"]{padding-left:16px}

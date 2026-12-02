@@ -26,13 +26,17 @@ function Progress({ current, frac = 0 }) {
   return (
     <header className="fixed inset-x-0 top-0 z-40 border-b-[1.5px] border-ink bg-paper/95 backdrop-blur">
       <div className="mx-auto flex h-[52px] max-w-[1200px] items-center gap-3 px-4 sm:px-6 lg:px-10">
-        <button type="button" onClick={() => go(0)} className="shrink-0 font-display text-lg font-semibold leading-none text-ink">How AI Thinks</button>
-        <nav aria-label="Chapters" className="flex min-w-0 flex-1 items-center gap-1 sm:gap-1.5">
+        <button type="button" onClick={() => go(0)} aria-label="How AI Thinks, go to the start" className="flex h-8 shrink-0 items-center font-display text-lg font-semibold leading-none text-ink">
+          {/* Phones show the app icon so the eight chapter buttons stay big enough to tap. */}
+          <svg className="h-7 w-7 sm:hidden" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1B1B1F"/><rect x="27" y="8" width="29" height="29" rx="7" fill="#2F5BFF"/><rect x="17.5" y="17.5" width="29" height="29" rx="7" fill="#F7F3EA" stroke="#1B1B1F" strokeWidth="3"/><rect x="8" y="27" width="29" height="29" rx="7" fill="#FFD23F" stroke="#1B1B1F" strokeWidth="3"/></svg>
+          <span className="hidden sm:inline">How AI Thinks</span>
+        </button>
+        <nav aria-label="Chapters" className="flex min-w-0 flex-1 items-center gap-0 sm:gap-1.5">
           {TITLES.map((t, n) => (
             <button
               key={n} type="button" onClick={() => go(n)} title={n === 0 ? 'Start' : 'Chapter ' + n + ': ' + t}
               aria-label={n === 0 ? 'Go to the start' : 'Go to chapter ' + n + ', ' + t} aria-current={n === current ? 'step' : undefined}
-              className="group flex h-8 min-w-0 flex-1 items-center"
+              className="group flex h-8 min-w-[24px] flex-1 items-center px-[2px] sm:px-0"
             >
               <span className={'seg block h-2 w-full rounded-full border-[1.5px] border-ink bg-card transition-colors group-hover:bg-hi' + (n === current && !reduced ? ' seg-cur' : '')}>
                 {/* finished chapters are full; the current one fills as you scroll through it */}
@@ -70,7 +74,7 @@ function Footer() {
         <div className="flex flex-wrap items-end justify-between gap-4" style={{ marginTop: '2.5rem', paddingTop: '1.5rem', borderTop: '1.5px solid var(--ink)' }}>
           <div>
             <div className="font-display text-xl font-semibold text-ink">How AI Thinks</div>
-            <p className="mt-1 text-sm text-ink">Designed &amp; directed by <b>Abhijeet Prasad</b> · 2026</p>
+            <p className="mt-1 text-sm text-ink">Designed &amp; directed by <a href="https://github.com/abhijeet12905-ctrl" target="_blank" rel="noopener noreferrer author" className="font-bold underline decoration-[1.5px] underline-offset-2 hover:bg-hi/40">Abhijeet Prasad</a> · 2026</p>
           </div>
           <a href="https://github.com/abhijeet12905-ctrl" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg border-[1.5px] border-ink bg-paper px-3 py-2 text-sm font-semibold text-ink hover:bg-hi/40">
             GitHub<span className="font-mono text-xs text-muted">@abhijeet12905-ctrl</span>
