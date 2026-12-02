@@ -76,8 +76,10 @@ function Footer() {
             <div className="font-display text-xl font-semibold text-ink">How AI Thinks</div>
             <p className="mt-1 text-sm text-ink">Designed &amp; directed by <a href="https://github.com/abhijeet12905-ctrl" target="_blank" rel="noopener noreferrer author" className="font-bold underline decoration-[1.5px] underline-offset-2 hover:bg-hi/40">Abhijeet Prasad</a> · 2026</p>
           </div>
-          <a href="https://github.com/abhijeet12905-ctrl" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg border-[1.5px] border-ink bg-paper px-3 py-2 text-sm font-semibold text-ink hover:bg-hi/40">
-            GitHub<span className="font-mono text-xs text-muted">@abhijeet12905-ctrl</span>
+          {/* The code for this page; the name on the left goes to the GitHub profile. */}
+          <a href="https://github.com/abhijeet12905-ctrl/how-ai-thinks" target="_blank" rel="noopener noreferrer" className="group inline-flex flex-col items-start gap-0.5 rounded-lg border-[1.5px] border-ink bg-paper px-3.5 py-2 shadow-note transition-transform hover:-translate-y-0.5 hover:bg-hi/40">
+            <span className="text-sm font-semibold text-ink">Peek inside its brain <span aria-hidden="true" className="inline-block transition-transform group-hover:translate-x-0.5">{'\u2192'}</span></span>
+            <span className="font-mono text-xs text-muted">github {'\u00b7'} how-ai-thinks</span>
           </a>
         </div>
       </div>
