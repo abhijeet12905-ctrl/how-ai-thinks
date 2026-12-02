@@ -80,6 +80,7 @@ const html = `<!DOCTYPE html>
 <title>${TITLE}</title>
 <meta name="description" content="${DESC}">
 <link rel="canonical" href="${URL}">
+<meta name="google-site-verification" content="XWKnflos1lTKzNfIBklWGC3nQALqvbcW8qiafWZV_bM">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Abhijeet Prasad">
 <meta name="theme-color" content="#F7F3EA">
