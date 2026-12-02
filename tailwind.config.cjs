@@ -4,7 +4,7 @@ module.exports = {
     extend: {
       colors: {
         paper: '#F7F3EA', card: '#FFFDF7', ink: '#1B1B1F', muted: '#6B6A73', blue: '#2F5BFF',
-        hi: '#FFD23F', bad: '#E5484D', good: '#2DA44E', line: 'rgba(27,27,31,0.18)'
+        hi: '#FFD23F', bad: '#C62F35', good: '#1A7F37', line: 'rgba(27,27,31,0.18)'
       },
       fontFamily: {
         display: ['Fraunces', 'Iowan Old Style', 'Palatino Linotype', 'Georgia', 'serif'],

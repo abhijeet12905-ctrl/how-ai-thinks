@@ -142,7 +142,7 @@ export function Descent() {
             ))}
             {trail.map((v, i) => <circle key={'d' + i} cx={sx(v)} cy={sy(loss(v))} r={3} fill="#2F5BFF" fillOpacity={0.45} />)}
             <line x1={tx1} y1={ty1} x2={tx2} y2={ty2} stroke="#FFD23F" strokeWidth={5} strokeLinecap="round" />
-            <circle cx={bx} cy={by - 9} r={9} fill={state === 'exploded' ? '#E5484D' : '#2F5BFF'} stroke="#1B1B1F" strokeWidth={1.5} />
+            <circle cx={bx} cy={by - 9} r={9} fill={state === 'exploded' ? '#C62F35' : '#2F5BFF'} stroke="#1B1B1F" strokeWidth={1.5} />
           </svg>
         )}
       </div>

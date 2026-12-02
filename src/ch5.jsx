@@ -86,7 +86,7 @@ function drawCurve(canvas, W, H, pts, vals, uniform) {
     const label = 'off the chart \u2191 ' + over.toFixed(1);
     g.font = '600 10px "JetBrains Mono", monospace';
     const w = g.measureText(label).width + 10;
-    g.fillStyle = '#E5484D'; g.fillRect(L + 4, 2, w, 14);
+    g.fillStyle = '#C62F35'; g.fillRect(L + 4, 2, w, 14);
     g.fillStyle = '#fff'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText(label, L + 9, 9);
   }
 }
@@ -420,9 +420,10 @@ export function Trainer() {
             {info && (
               <div className="mt-1 overflow-x-auto">
                 <table className="w-full min-w-[300px] font-mono text-xs tabular-nums">
+                  <thead><tr className="text-left text-muted"><th className="py-0.5 font-normal">weights</th><th className="font-normal">shape</th><th className="text-right font-normal">dials</th></tr></thead>
                   <tbody>
                     {info.tensors.map((t) => (
-                      <tr key={t.name} className="border-t border-line text-ink first:border-t-0"><td className="py-0.5">{t.name}</td><td className="text-muted">{t.shape}</td><td className="text-right">{fmtInt(t.size)}</td></tr>
+                      <tr key={t.name} className="border-t border-line text-ink"><td className="py-0.5">{t.name}</td><td className="text-muted">{t.shape}</td><td className="text-right">{fmtInt(t.size)}</td></tr>
                     ))}
                   </tbody>
                 </table>

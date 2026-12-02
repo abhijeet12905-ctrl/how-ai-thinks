@@ -123,7 +123,7 @@ export function Neuron() {
                 const cx = sx(p.x), cy = sy(p.y);
                 return (
                   <g key={i}>
-                    {wrong && <circle cx={cx} cy={cy} r={12} fill="none" stroke="#E5484D" strokeWidth={2.5} />}
+                    {wrong && <circle cx={cx} cy={cy} r={12} fill="none" stroke="#C62F35" strokeWidth={2.5} />}
                     {p.label === 1
                       ? <circle cx={cx} cy={cy} r={6} fill="#2F5BFF" stroke="#1B1B1F" strokeWidth={1.2} />
                       : <rect x={cx - 5.5} y={cy - 5.5} width={11} height={11} fill="#FFD23F" stroke="#1B1B1F" strokeWidth={1.2} />}
