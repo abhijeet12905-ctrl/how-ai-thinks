@@ -53,6 +53,16 @@ function Progress({ current, frac = 0 }) {
   );
 }
 
+// A sticky-note link card for the footer. Both cards share it so they always match.
+function FooterCard({ href, title, sub, rel = 'noopener noreferrer' }) {
+  return (
+    <a href={href} target="_blank" rel={rel} className="group flex w-full flex-col items-start gap-0.5 rounded-lg border-[1.5px] border-ink bg-paper px-3.5 py-2 shadow-note transition-transform hover:-translate-y-0.5 hover:bg-hi/40 sm:w-[20rem]">
+      <span className="text-sm font-semibold text-ink">{title} <span aria-hidden="true" className="inline-block transition-transform group-hover:translate-x-0.5">{'\u2192'}</span></span>
+      <span className="font-mono text-xs text-muted">{sub}</span>
+    </a>
+  );
+}
+
 function Footer() {
   return (
     <footer className="border-t-[1.5px] border-ink bg-card">
@@ -71,16 +81,14 @@ function Footer() {
         <p className="mt-8 max-w-[65ch] text-sm leading-relaxed text-muted">
           Everything on this page runs in your browser. The neural network, its backpropagation and its optimiser are written by hand in plain JavaScript with no machine-learning library. The three training texts were written for this page.
         </p>
-        <div className="flex flex-wrap items-end justify-between gap-4" style={{ marginTop: '2.5rem', paddingTop: '1.5rem', borderTop: '1.5px solid var(--ink)' }}>
-          <div>
-            <div className="font-display text-xl font-semibold text-ink">How AI Thinks</div>
-            <p className="mt-1 text-sm text-ink">Designed &amp; directed by <a href="https://github.com/abhijeet12905-ctrl" target="_blank" rel="noopener noreferrer author" className="font-bold underline decoration-[1.5px] underline-offset-2 hover:bg-hi/40">Abhijeet Prasad</a> · 2026</p>
+        <div style={{ marginTop: '2.5rem', paddingTop: '1.5rem', borderTop: '1.5px solid var(--ink)' }}>
+          <div className="font-display text-xl font-semibold text-ink">How AI Thinks</div>
+          {/* Two matching cards: the person (GitHub profile) and the project (its code). */}
+          <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:justify-between">
+            <FooterCard href="https://github.com/abhijeet12905-ctrl" rel="noopener noreferrer author" title="Abhijeet Prasad" sub={'the brain behind the brain \u00b7 github'} />
+            <FooterCard href="https://github.com/abhijeet12905-ctrl/how-ai-thinks" title="Peek inside its brain" sub={'github \u00b7 how-ai-thinks'} />
           </div>
-          {/* The code for this page; the name on the left goes to the GitHub profile. */}
-          <a href="https://github.com/abhijeet12905-ctrl/how-ai-thinks" target="_blank" rel="noopener noreferrer" className="group inline-flex flex-col items-start gap-0.5 rounded-lg border-[1.5px] border-ink bg-paper px-3.5 py-2 shadow-note transition-transform hover:-translate-y-0.5 hover:bg-hi/40">
-            <span className="text-sm font-semibold text-ink">Peek inside its brain <span aria-hidden="true" className="inline-block transition-transform group-hover:translate-x-0.5">{'\u2192'}</span></span>
-            <span className="font-mono text-xs text-muted">github {'\u00b7'} how-ai-thinks</span>
-          </a>
+          <p className="mt-4 text-sm text-ink">Designed &amp; directed by <b>Abhijeet Prasad</b> · 2026</p>
         </div>
       </div>
     </footer>
