@@ -109,6 +109,9 @@ const html = `<!DOCTYPE html>
 <style>${css}
 ${ssrCss}</style>
 <script type="application/ld+json">${jsonLd}</script>
+<!-- Vercel Web Analytics: cookieless visitor counts -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <div id="root">
